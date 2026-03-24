@@ -1,0 +1,12 @@
+{
+  "browserType": "chromium",
+  "headless": false,
+  "url": "https://beta-app.translate.video",
+  "email": "tptestbot.one@vitra.ai",
+  "password": "TestPassword123",
+  "otp": "256984",
+  "mailinatorUrl": "https://www.mailinator.com/v4/public/inboxes.jsp?to",
+  "paths": {
+    "videoSample": "./resources/sample-video.mp4"
+  }
+}
